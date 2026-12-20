@@ -3,6 +3,12 @@
 #### Connect with me: 
 - [📧 Linkedin][linkedin]
 
+## 🥤 codeshaker
+
+[![Latest codeshaker article](https://www.codeshaker.pl/api/latest-article?locale=en)](https://www.codeshaker.pl/)
+
+[Show more →](https://www.codeshaker.pl/)
+
 ## 🏰 Acquired knowledge:
 
 <table>
