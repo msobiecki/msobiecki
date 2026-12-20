@@ -5,7 +5,7 @@
 
 ## 🥤 codeshaker
 
-<a href="https://www.codeshaker.pl/">
+<a href="https://www.codeshaker.pl/api/latest-article/redirect?locale=en">
   <picture>
     <source
       srcset="https://www.codeshaker.pl/api/latest-article?locale=en&amp;theme=dark"
