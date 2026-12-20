@@ -3,7 +3,7 @@
 #### Connect with me: 
 - [📧 Linkedin][linkedin]
 
-## 🥤 codeshaker
+## 🥤 codeshaker Blog
 
 <a href="https://www.codeshaker.pl/api/latest-article/redirect?locale=en">
   <picture>
