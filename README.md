@@ -5,7 +5,22 @@
 
 ## 🥤 codeshaker
 
-[![Latest codeshaker article](https://www.codeshaker.pl/api/latest-article?locale=en)](https://www.codeshaker.pl/)
+<a href="https://www.codeshaker.pl/">
+  <picture>
+    <source
+      srcset="https://www.codeshaker.pl/api/latest-article?locale=en&amp;theme=dark"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://www.codeshaker.pl/api/latest-article?locale=en&amp;theme=light"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img
+      src="https://www.codeshaker.pl/api/latest-article?locale=en&amp;theme=light"
+      alt="Latest CodeShaker article"
+    />
+  </picture>
+</a>
 
 [Show more →](https://www.codeshaker.pl/)
 
